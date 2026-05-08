@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: render-relay
+    runtime: node
+    buildCommand: ""
+    startCommand: node server.js
+    envVars:
+      - key: TARGET_DOMAIN
+        value: ""   # <-- آدرس پنلت رو اینجا بذار
