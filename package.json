@@ -1,0 +1,14 @@
+{
+  "name": "render-relay",
+  "version": "1.0.0",
+  "description": "HTTP Relay for Render.com — mirrors netlify-relay behavior",
+  "main": "server.js",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
